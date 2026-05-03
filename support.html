@@ -1,94 +1,206 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Help & Support - Move Mates</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Help & Support - ActiveBuddies</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f5; min-height: 100vh; color: #333; }
-        .header { background: #1E3A8A; padding: 24px; text-align: center; border-bottom: 3px solid #FFE082; }
-        .header h1 { color: #FFE082; font-size: 28px; letter-spacing: 2px; }
-        .nav { display: flex; justify-content: center; gap: 24px; margin-top: 12px; }
-        .nav a { color: #fff; text-decoration: none; font-weight: bold; font-size: 14px; }
-        .nav a:hover { color: #FFE082; }
-        .container { max-width: 800px; margin: 40px auto; padding: 0 20px 60px; }
-        .card { background: #fff; border-radius: 16px; padding: 40px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); margin-bottom: 24px; }
-        h2 { color: #1E3A8A; margin: 0 0 16px; font-size: 22px; }
-        h3 { color: #5B3BAA; margin: 20px 0 8px; font-size: 16px; }
-        p, li { line-height: 1.8; margin-bottom: 12px; color: #555; }
-        ul, ol { padding-left: 24px; margin-bottom: 16px; }
-        .faq-question { font-weight: bold; color: #1E3A8A; margin-top: 16px; }
-        .contact-card { background: #22B6B6; border-radius: 16px; padding: 32px; text-align: center; }
-        .contact-card h2 { color: #fff; }
-        .contact-card p { color: #e0f7fa; }
-        .contact-card a { color: #FFE082; font-weight: bold; text-decoration: none; }
-        .contact-card a:hover { text-decoration: underline; }
-        .footer { text-align: center; padding: 24px; color: #888; font-size: 12px; }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #f5f5f5;
+        min-height: 100vh;
+        color: #333;
+      }
+      .header {
+        background: #1e3a8a;
+        padding: 24px;
+        text-align: center;
+        border-bottom: 3px solid #ffe082;
+      }
+      .header h1 {
+        color: #ffe082;
+        font-size: 28px;
+        letter-spacing: 2px;
+      }
+      .nav {
+        display: flex;
+        justify-content: center;
+        gap: 24px;
+        margin-top: 12px;
+      }
+      .nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 14px;
+      }
+      .nav a:hover {
+        color: #ffe082;
+      }
+      .container {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px 60px;
+      }
+      .card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 40px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        margin-bottom: 24px;
+      }
+      h2 {
+        color: #1e3a8a;
+        margin: 0 0 16px;
+        font-size: 22px;
+      }
+      h3 {
+        color: #5b3baa;
+        margin: 20px 0 8px;
+        font-size: 16px;
+      }
+      p,
+      li {
+        line-height: 1.8;
+        margin-bottom: 12px;
+        color: #555;
+      }
+      ul,
+      ol {
+        padding-left: 24px;
+        margin-bottom: 16px;
+      }
+      .faq-question {
+        font-weight: bold;
+        color: #1e3a8a;
+        margin-top: 16px;
+      }
+      .contact-card {
+        background: #22b6b6;
+        border-radius: 16px;
+        padding: 32px;
+        text-align: center;
+      }
+      .contact-card h2 {
+        color: #fff;
+      }
+      .contact-card p {
+        color: #e0f7fa;
+      }
+      .contact-card a {
+        color: #ffe082;
+        font-weight: bold;
+        text-decoration: none;
+      }
+      .contact-card a:hover {
+        text-decoration: underline;
+      }
+      .footer {
+        text-align: center;
+        padding: 24px;
+        color: #888;
+        font-size: 12px;
+      }
     </style>
-</head>
-<body>
+  </head>
+  <body>
     <div class="header">
-        <h1>MOVE MATES</h1>
-        <nav class="nav">
-            <a href="index.html">Home</a>
-            <a href="privacy-policy.html">Privacy Policy</a>
-            <a href="support.html">Help & Support</a>
-        </nav>
+      <h1>ActiveBuddies</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="support.html">Help & Support</a>
+      </nav>
     </div>
     <div class="container">
-        <div class="card">
-            <h2>Getting Started</h2>
+      <div class="card">
+        <h2>Getting Started</h2>
 
-            <h3>For Parents</h3>
-            <ol>
-                <li>Download Move Mates from the App Store</li>
-                <li>Tap "I'm a Parent" and create your account</li>
-                <li>Add your children from the "Manage Kids" screen</li>
-                <li>Set activity goals for each child</li>
-                <li>Share the username and PIN with your child so they can log in</li>
-            </ol>
+        <h3>For Parents</h3>
+        <ol>
+          <li>Download ActiveBuddies from the App Store</li>
+          <li>Tap "I'm a Parent" and create your account</li>
+          <li>Add your children from the "Manage Kids" screen</li>
+          <li>Set activity goals for each child</li>
+          <li>Share the username and PIN with your child so they can log in</li>
+        </ol>
 
-            <h3>For Kids</h3>
-            <ol>
-                <li>Open Move Mates and tap "I'm a Kid"</li>
-                <li>Enter your username and PIN (ask your parent if you don't know it)</li>
-                <li>Record your activities from the dashboard</li>
-                <li>Track your streaks and watch your progress grow!</li>
-            </ol>
-        </div>
+        <h3>For Kids</h3>
+        <ol>
+          <li>Open ActiveBuddies and tap "I'm a Kid"</li>
+          <li>
+            Enter your username and PIN (ask your parent if you don't know it)
+          </li>
+          <li>Record your activities from the dashboard</li>
+          <li>Track your streaks and watch your progress grow!</li>
+        </ol>
+      </div>
 
-        <div class="card">
-            <h2>Frequently Asked Questions</h2>
+      <div class="card">
+        <h2>Frequently Asked Questions</h2>
 
-            <p class="faq-question">How do I reset my child's PIN?</p>
-            <p>Log in as a parent, go to "Manage Kids", select the child, and you can update their PIN from there.</p>
+        <p class="faq-question">How do I reset my child's PIN?</p>
+        <p>
+          Log in as a parent, go to "Manage Kids", select the child, and you can
+          update their PIN from there.
+        </p>
 
-            <p class="faq-question">Can I have multiple children on one parent account?</p>
-            <p>Yes! You can add as many children as you need from the "Manage Kids" screen. Each child gets their own username, PIN, and progress tracking.</p>
+        <p class="faq-question">
+          Can I have multiple children on one parent account?
+        </p>
+        <p>
+          Yes! You can add as many children as you need from the "Manage Kids"
+          screen. Each child gets their own username, PIN, and progress
+          tracking.
+        </p>
 
-            <p class="faq-question">How does activity approval work?</p>
-            <p>When your child records an activity, it appears on your parent dashboard for approval. You can approve or decline each activity. Approved activities count toward their goals.</p>
+        <p class="faq-question">How does activity approval work?</p>
+        <p>
+          When your child records an activity, it appears on your parent
+          dashboard for approval. You can approve or decline each activity.
+          Approved activities count toward their goals.
+        </p>
 
-            <p class="faq-question">What happens if I forget my password?</p>
-            <p>On the parent login screen, use the "Forgot Password" option to reset your password via email.</p>
+        <p class="faq-question">What happens if I forget my password?</p>
+        <p>
+          On the parent login screen, use the "Forgot Password" option to reset
+          your password via email.
+        </p>
 
-            <p class="faq-question">Is my child's data safe?</p>
-            <p>Yes. We take privacy seriously, especially for children. All data is encrypted, we don't show ads, and we never sell or share personal information. See our <a href="privacy-policy.html">Privacy Policy</a> for full details.</p>
+        <p class="faq-question">Is my child's data safe?</p>
+        <p>
+          Yes. We take privacy seriously, especially for children. All data is
+          encrypted, we don't show ads, and we never sell or share personal
+          information. See our
+          <a href="privacy-policy.html">Privacy Policy</a> for full details.
+        </p>
 
-            <p class="faq-question">Can my child use the app without internet?</p>
-            <p>An internet connection is required to log in and sync activity data. This ensures parents always have an up-to-date view of their child's progress.</p>
-        </div>
+        <p class="faq-question">Can my child use the app without internet?</p>
+        <p>
+          An internet connection is required to log in and sync activity data.
+          This ensures parents always have an up-to-date view of their child's
+          progress.
+        </p>
+      </div>
 
-        <div class="contact-card">
-            <h2>Need More Help?</h2>
-            <p>We're here to help! If you have questions, feedback, or need assistance, please reach out:</p>
-            <p><a href="mailto:rssamarakoon@gmail.com">rssamarakoon@gmail.com</a></p>
-            <p>We aim to respond within 24 hours.</p>
-        </div>
+      <div class="contact-card">
+        <h2>Need More Help?</h2>
+        <p>
+          We're here to help! If you have questions, feedback, or need
+          assistance, please reach out:
+        </p>
+        <p>
+          <a href="mailto:rssamarakoon@gmail.com">rssamarakoon@gmail.com</a>
+        </p>
+        <p>We aim to respond within 24 hours.</p>
+      </div>
     </div>
-    <div class="footer">
-        &copy; 2026 Move Mates. All rights reserved.
-    </div>
-</body>
+    <div class="footer">&copy; 2026 ActiveBuddies. All rights reserved.</div>
+  </body>
 </html>
